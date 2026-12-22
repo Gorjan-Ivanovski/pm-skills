@@ -1,0 +1,3 @@
+interface:
+  display_name: "Tracker updater"
+  short_description: "Proposed changes to Jira or another tracker, applied only after you approve them"

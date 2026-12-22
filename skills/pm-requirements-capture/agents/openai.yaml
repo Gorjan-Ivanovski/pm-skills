@@ -1,0 +1,3 @@
+interface:
+  display_name: "Requirements capture"
+  short_description: "Numbered, prioritised requirements with acceptance criteria and sources"

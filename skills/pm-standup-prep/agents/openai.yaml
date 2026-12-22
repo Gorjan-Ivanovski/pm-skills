@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stand-up prep"
+  short_description: "A one-minute stand-up brief from the board, blockers first"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Meeting minutes"
+  short_description: "Minutes with decisions and actions that have owners and dates"

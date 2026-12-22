@@ -1,9 +1,16 @@
 {
   "name": "pm-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "36 skills for running IT projects: weekly status capture, steering committee packs, PMO and stakeholder reporting, risks, issues, dependencies and change control, meetings, start-up and planning, release and closure, commercials, change management and agile ceremonies.",
   "author": {
     "name": "Gorjan Ivanovski"
   },
-  "keywords": ["project-management", "steerco", "status-report", "risk-register", "agile", "pmo"]
+  "keywords": [
+    "project-management",
+    "steerco",
+    "status-report",
+    "risk-register",
+    "agile",
+    "pmo"
+  ]
 }

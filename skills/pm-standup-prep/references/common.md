@@ -34,6 +34,15 @@ Never block on a missing source. Record it as missing and carry on.
 
 Save each output in the matching project subfolder when there is one, and give the user the file either way. Read last period's version of the same output first when one exists: most PM documents are updates, and what changed is the part people read.
 
+## When something is not available
+
+These skills run in more than one assistant, and what each can reach differs by app, plan and workspace. Check before relying on any of these:
+
+- **No shared folder.** Ask the user to attach `project.md` and the last version of the output, or to paste them. At the end give back the updated files to keep and attach next time. Never say a file was saved to a folder unless it was.
+- **Cannot run code, or a library is missing.** Say so in one line, then give the same content in the reply: tables for registers, slide titles and content for a deck, headed text for a document. Never say a file was made when it was not.
+- **Another `pm-` skill is named but not installed.** Do that step from what you have, and tell the user which skill would do it more fully.
+- **A connection is missing.** Ask for an export or a paste instead.
+
 ## Rules every output follows
 
 - **Nothing invented.** No date, figure, estimate, name, owner or percentage that a source did not supply. A missing value is written `DATA NEEDED: <what, and who is likely to have it>`, and every such marker is listed for the user at hand-over.
@@ -67,7 +76,7 @@ Formats, unless the user or the organisation's template says otherwise:
 
 - **Papers, plans, briefs and reports:** a Word document, built with the document skill available in the session.
 - **Registers and trackers:** an Excel workbook, built with the spreadsheet skill: one row per item with an ID, frozen header, filters, dropdowns for status and rating, one sheet per register.
-- **Packs:** a PowerPoint deck. If the `pm-steerco-pack` skill is installed (in the pm-skills plugin it is the folder beside this skill, `../pm-steerco-pack/`), build with its `scripts/build_deck.py` and the slide types in its `references/pack-spec.md` (points, table, two_tables, decision, schedule, budget, summary), passing the company profile when there is one. Otherwise build with the presentation skill and follow the same design.
+- **Packs:** a PowerPoint deck. If the `pm-steerco-pack` skill is installed (in the pm-skills plugin it is the folder beside this skill, `../pm-steerco-pack/`) and its files can be read and run, build with its `scripts/build_deck.py` and the slide types in its `references/pack-spec.md` (points, table, two_tables, decision, schedule, budget, summary), passing the company profile when there is one. Otherwise build with the presentation skill and follow the same design.
 - **Emails and messages:** plain text in the reply, ready to paste.
 
 ## Handing over

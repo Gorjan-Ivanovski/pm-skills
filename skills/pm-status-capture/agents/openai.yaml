@@ -1,0 +1,3 @@
+interface:
+  display_name: "Weekly status capture"
+  short_description: "The weekly status record every report is written from"

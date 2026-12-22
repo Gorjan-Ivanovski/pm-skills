@@ -1,0 +1,3 @@
+interface:
+  display_name: "Backlog refinement"
+  short_description: "A readiness review, proposed story fixes and a session agenda"

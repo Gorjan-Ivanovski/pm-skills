@@ -1,0 +1,3 @@
+interface:
+  display_name: "Dependency tracker"
+  short_description: "Dependencies with an owner on each side, a needed-by date and early warning"

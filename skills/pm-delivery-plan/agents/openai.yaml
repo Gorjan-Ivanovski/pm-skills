@@ -1,0 +1,3 @@
+interface:
+  display_name: "Delivery plan"
+  short_description: "Epics laid across sprints to go-live, with capacity and release points"

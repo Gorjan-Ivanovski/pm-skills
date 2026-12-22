@@ -1,0 +1,3 @@
+interface:
+  display_name: "PMO weekly report"
+  short_description: "A one-page PMO report and the field values for the PMO’s tool"

@@ -1,20 +1,28 @@
-# PM skills for Claude
+# PM skills for Claude and ChatGPT
 
-36 skills for running IT projects, installed together as one plugin. Each folder under `skills/` is one skill.
+36 skills for running IT projects, installed together as one plugin or one at a time. Each folder under `skills/` is one skill, and the same files work in both apps.
 
 By Gorjan Ivanovski, Senior IT Project and Program Manager, Brisbane.
 
-## Install
+## Install in Claude
 
 Turn on "Code execution and file creation" in Claude under Settings > Capabilities first. On a Team or Enterprise plan, an administrator may control which skills you can add.
 
 - **Claude app, from this repository:** Customize > Plugins > Add > Add marketplace > Add from a repository, then enter `Gorjan-Ivanovski/pm-skills` and install `pm-skills`.
 - **Claude Code:** run `claude plugin marketplace add Gorjan-Ivanovski/pm-skills`, then `claude plugin install pm-skills@pm-skills`.
-- **One skill at a time:** zip a folder from `skills/` and upload it to Claude.
+- **One skill at a time:** download it from the [AI skills page](https://gorjan-personal-website-production.up.railway.app/tools/skills), or zip a folder from `skills/`, and upload it.
+
+## Install in ChatGPT
+
+OpenAI lists skills as available on Business, Enterprise, Healthcare and Edu plans. A workspace administrator may control uploads.
+
+- **One skill at a time:** download it from the [AI skills page](https://gorjan-personal-website-production.up.railway.app/tools/skills), then in ChatGPT choose Plugins > Skills > Add > Upload from your computer. ChatGPT scans a skill before you can use it. Type `@` in a chat to pick it.
+- **All 36 together:** download the ChatGPT plugin from the same page, then choose Plugins > Add ZIP file. Some workspaces only let an administrator do this.
+- **Codex CLI:** run `codex plugin marketplace add Gorjan-Ivanovski/pm-skills`.
 
 ## How they fit together
 
-- **One folder holds your work.** Create a folder called `PM Company Profiles` and share it with Claude. Each company gets a subfolder for its templates and brand files; each project gets a subfolder for its project file, status records, packs, documents and registers.
+- **One folder holds your work.** Create a folder called `PM Company Profiles` and share it with the assistant. Where the app cannot share a folder, attach the project file and last output instead. Each company gets a subfolder for its templates and brand files; each project gets a subfolder for its project file, status records, packs, documents and registers.
 - **One project file per project.** The first skill to meet a new project runs a short setup: it checks what is connected, shows a checklist of sources, asks the few things it cannot look up, and saves `project.md`. After that no skill asks again.
 - **One status record per week.** `pm-status-capture` gathers the week's facts once. The steering committee pack, PMO report and stakeholder update are all written from it, so they agree.
 - **One look.** Documents and decks use the default design, or a company's own template and brand once its profile has been confirmed.
@@ -66,8 +74,9 @@ Turn on "Code execution and file creation" in Claude under Settings > Capabiliti
 - It will not send emails, submit forms, approve invoices or change tickets until you have seen the exact content and agreed.
 - Contract and statement of work reviews are from a delivery point of view and are not legal advice.
 
-## State of testing, 18 December 2026
+## State of testing, 22 December 2026
 
+- **ChatGPT:** the files follow the format OpenAI publishes. They have not yet been installed or run in ChatGPT, and the skills that build Word, Excel and PowerPoint files depend on what ChatGPT can run in your workspace.
 - `pm-steerco-pack`: the deck builder has been run and rendered in the default look and inside a stand-in company template. Not yet run with a real corporate template or opened in PowerPoint itself.
 - `pm-status-capture` and the other 34 skills: written and format-checked, not yet run on a real project. Expect to adjust them after first use.
 

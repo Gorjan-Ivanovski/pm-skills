@@ -1,0 +1,3 @@
+interface:
+  display_name: "Sprint report"
+  short_description: "A sprint report with velocity, scope change and forecast"

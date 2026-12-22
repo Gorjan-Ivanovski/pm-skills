@@ -1,0 +1,3 @@
+interface:
+  display_name: "Business case"
+  short_description: "A business case document or pack with a financial summary and funding request"

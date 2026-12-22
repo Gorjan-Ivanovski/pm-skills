@@ -1,0 +1,3 @@
+interface:
+  display_name: "Budget update"
+  short_description: "An updated budget with forecast at completion, variance and what moved"

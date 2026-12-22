@@ -1,0 +1,3 @@
+interface:
+  display_name: "Risk register"
+  short_description: "A risk register with ratings, owners, responses and what moved"

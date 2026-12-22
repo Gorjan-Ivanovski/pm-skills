@@ -1,0 +1,3 @@
+interface:
+  display_name: "Closure report"
+  short_description: "A closure report with results against baseline, handover register and lessons"

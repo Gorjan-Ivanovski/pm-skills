@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stakeholder update"
+  short_description: "A short update email, tailored to its audience"

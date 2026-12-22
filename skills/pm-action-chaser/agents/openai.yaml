@@ -1,0 +1,3 @@
+interface:
+  display_name: "Action chaser"
+  short_description: "Open actions grouped by person, with a short nudge for each"

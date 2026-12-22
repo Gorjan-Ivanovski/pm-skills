@@ -1,0 +1,3 @@
+interface:
+  display_name: "Issue log"
+  short_description: "An issue log with owners and next actions, tracked to closure"

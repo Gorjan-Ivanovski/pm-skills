@@ -1,0 +1,3 @@
+interface:
+  display_name: "Sprint planning"
+  short_description: "Capacity, a proposed sprint goal and scope, and the agreed sprint plan"

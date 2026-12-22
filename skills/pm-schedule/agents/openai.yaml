@@ -1,0 +1,3 @@
+interface:
+  display_name: "Schedule"
+  short_description: "A schedule or plan on a page, with milestones, critical path and what moved"

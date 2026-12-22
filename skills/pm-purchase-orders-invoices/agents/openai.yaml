@@ -1,0 +1,3 @@
+interface:
+  display_name: "Purchase orders and invoices"
+  short_description: "Purchase requests, invoice checks against the order, and chasers"

@@ -45,6 +45,8 @@ If there is no `project.md`, run the setup once.
 
 Do not block on a missing source. Record it as missing in `project.md`, carry on, and list it under Open items in the record.
 
+What can be reached differs by app, plan and workspace. Where no folder can be shared, ask the user to attach `project.md` and last week's record, and give both back updated at the end to keep and attach next week. Never say a file was saved to a folder unless it was.
+
 `project.md` uses this shape:
 
 ```markdown

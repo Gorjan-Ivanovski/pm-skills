@@ -1,0 +1,3 @@
+interface:
+  display_name: "Resource plan"
+  short_description: "Roles needed against people available, with gaps, cost and requests"

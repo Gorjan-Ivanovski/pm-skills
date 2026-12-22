@@ -74,6 +74,8 @@ python scripts/build_deck.py spec.json out.pptx --profile "<profiles folder>/<Co
 
 The script stops with a list of problems if a slide has no title or source line, a decision has no deadline block, or a pack marked final still contains DATA NEEDED markers. Fix the spec; do not bypass the checks.
 
+The script needs Python and `python-pptx`. If code cannot run here, or the library is missing and cannot be installed, say so in one line. Then build the deck with whatever presentation tool the app has, following the same order, titles and blocks; if there is none, give the pack in the reply slide by slide, with the tables. Never say a deck was made when it was not.
+
 ### 4. Look at it
 
 ```bash
