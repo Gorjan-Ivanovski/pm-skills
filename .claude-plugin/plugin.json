@@ -12,5 +12,6 @@
     "risk-register",
     "agile",
     "pmo"
-  ]
+  ],
+  "license": "MIT"
 }

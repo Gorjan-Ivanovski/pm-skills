@@ -83,3 +83,7 @@ OpenAI lists skills as available on Business, Enterprise, Healthcare and Edu pla
 ## Honest limits
 
 These are one practitioner's skills. They are free, they come with no warranty, and you remain responsible for what you send. They are aligned with PRINCE2, the PMBOK Guide and Scrum and are not endorsed by any of them, or by Anthropic or OpenAI.
+
+## Licence
+
+[MIT](LICENSE). You can use, change and share these skills, including at work, as long as you keep the copyright notice.
