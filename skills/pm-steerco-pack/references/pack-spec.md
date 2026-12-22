@@ -39,7 +39,7 @@ A `version` containing the word "final" makes the build refuse any DATA NEEDED m
 {
   "type": "decision",
   "table": {
-    "columns": ["What changes", "A · Hold scope", "B · Defer linking · Recommended", "C · Add vendor testers"],
+    "columns": ["What changes", "A · Hold scope", "B · Defer groups · Recommended", "C · Add vendor testers"],
     "recommended": 2,
     "bold_cells": [[0, 2], [1, 2]],
     "rows": [["Go-live", "15 Mar 2027, 10 days late", "1 Mar 2027, on baseline", "8 Mar 2027, 5 days late"]]
