@@ -1,0 +1,14 @@
+{
+  "name": "pm-skills",
+  "description": "Project management skills for Claude, by Gorjan Ivanovski",
+  "owner": {
+    "name": "Gorjan Ivanovski"
+  },
+  "plugins": [
+    {
+      "name": "pm-skills",
+      "source": "./",
+      "description": "36 skills for running IT projects: weekly status capture, steering committee packs, PMO and stakeholder reporting, risks, issues, dependencies and change control, meetings, start-up and planning, release and closure, commercials, change management and agile ceremonies."
+    }
+  ]
+}

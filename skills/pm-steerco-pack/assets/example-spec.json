@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "project": "Online Booking Platform",
+    "forum": "Steering Committee",
+    "meeting_date": "17 December 2026",
+    "data_as_at": "15 December 2026",
+    "prepared_by": "Project Manager",
+    "version": "1.0, pre-read",
+    "classification": "Internal · Example data"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Steering committee pack · Example with fictional data",
+      "status": "at_risk",
+      "headline": "Go-live is forecast 10 working days late. One scope decision by 22 December holds the 1 March date."
+    },
+    {
+      "type": "decision",
+      "eyebrow": "Decision 1 of 2 · Steering Committee · Due 22 Dec 2026",
+      "title": "We recommend deferring group bookings to April, which holds the 1 March go-live",
+      "title_focus": "deferring group bookings to April",
+      "table": {
+        "columns": ["What changes", "A · Hold scope", "B · Defer groups · Recommended", "C · Add vendor testers"],
+        "recommended": 2,
+        "bold_cells": [[0, 2], [1, 2]],
+        "rows": [
+          ["Go-live", "15 Mar 2027, 10 days late", "1 Mar 2027, on baseline", "8 Mar 2027, 5 days late"],
+          ["Forecast cost", "$4.33m, 3.1% over", "$4.27m, 1.7% over", "$4.49m, 6.9% over"],
+          ["Budget status", "On track", "On track", "At risk"],
+          ["Contingency used", "$0.13m of $0.30m", "$0.07m of $0.30m", "$0.29m of $0.30m"],
+          ["Scope at go-live", "All 14 features", "13 of 14, groups in April", "All 14 features"],
+          ["Customer impact", "None", "Phone support for groups", "None"],
+          ["Main risk", "One week before change freeze", "No retest time in user testing", "Testers new to the system"]
+        ]
+      },
+      "why": {"label": "Why option B", "text": "It is the only option that holds the 1 March date, and it costs the least. Group booking keeps a phone workaround until Release 1.1 in April."},
+      "deadline": {"label": "If no decision by 22 Dec", "text": "Option A applies. Go-live moves to 15 March, one week before the 22 March change freeze."},
+      "source": "Source: status record, week ending 15 Dec 2026. Options costed from vendor re-plan, 9 Dec 2026."
+    },
+    {
+      "type": "decision",
+      "eyebrow": "Decision 2 of 2 · Sponsor · Due 22 Dec 2026",
+      "title": "We recommend drawing up to $0.13m of contingency to keep vendor support through system testing",
+      "title_focus": "drawing up to $0.13m of contingency",
+      "table": {
+        "columns": ["What changes", "Approve · Recommended", "Do not approve"],
+        "recommended": 1,
+        "bold_cells": [[0, 1], [1, 1]],
+        "rows": [
+          ["Vendor support", "Continues to 28 Jan test exit", "Ends 8 Jan"],
+          ["System test exit", "28 Jan, as forecast", "After 28 Jan, date unknown"],
+          ["Contingency left", "$0.17m ($0.23m with option B)", "$0.30m"],
+          ["Forecast cost", "$4.33m ($4.27m with option B)", "$4.20m plus cost of delay"],
+          ["Main risk", "Vendor patch fails again", "Both High items stay open"]
+        ]
+      },
+      "noting": {"label": "For noting, no decision needed", "text": "The Test Lead starts on 11 January. Penetration testing is booked for 8 February."},
+      "deadline": {"label": "If no decision by 22 Dec", "big": "8 Jan", "text": "Vendor support ends. Work on the two High items stops and system test exit slips past 28 January."},
+      "how": {"label": "How to decide", "text": "Reply to this pre-read, or decide at the 17 December meeting. Both decisions are recorded in the minutes."},
+      "source": "Source: vendor statement of work variation, 9 Dec 2026, and contingency register."
+    },
+    {
+      "type": "summary",
+      "eyebrow": "Executive summary",
+      "title": "Go-live is forecast for 15 March, 10 working days late, because data import defects have delayed system testing",
+      "title_focus": "15 March, 10 working days late",
+      "hero": {
+        "status": "at_risk",
+        "trend": "↓ Worsening, was On track",
+        "confidence": "Amber",
+        "figures": [
+          {"label": "Go-live slip", "value": "10 days", "note": "15 Mar, was 1 Mar"},
+          {"label": "Cost variance", "value": "+3.1%", "note": "Tolerance is 5%"},
+          {"label": "Decisions due", "value": "22 Dec", "note": "On pages 2 and 3"}
+        ]
+      },
+      "tiles": [
+        {"name": "Schedule", "status": "at_risk", "trend": "↓ was On track", "basis": "Go-live forecast 15 Mar, 10 working days late."},
+        {"name": "Scope", "status": "on_track", "trend": "→ no change", "basis": "All 14 features in the current plan."},
+        {"name": "Budget", "status": "on_track", "trend": "↓ worsening", "basis": "Forecast 3.1% over, inside the 5% tolerance."},
+        {"name": "Resources", "status": "at_risk", "trend": "↑ improving", "basis": "Test Lead vacancy covered until 11 Jan start."},
+        {"name": "Risk", "status": "at_risk", "trend": "→ no change", "basis": "2 of the top 5 rated High, both with responses."}
+      ],
+      "changed_label": "Changed since the 19 November meeting",
+      "changed": ["Build completed on 4 December, 5 working days late.", "One new High issue: import fails on duplicate references."],
+      "source": "Source: status record, week ending 15 Dec 2026. Status set against the tolerances on page 10."
+    },
+    {
+      "type": "schedule",
+      "eyebrow": "Schedule",
+      "title": "The slip in system testing carries through to a 10-day slip at go-live",
+      "title_focus": "10-day slip at go-live",
+      "axis": {"start": "2026-08-01", "end": "2027-03-31"},
+      "today": "2026-12-17",
+      "milestones": [
+        {"name": "Design sign-off", "baseline": "2026-08-28", "actual": "2026-08-28", "status": "on_track", "label": "On time, 28 Aug"},
+        {"name": "Build complete", "baseline": "2026-11-27", "actual": "2026-12-04", "status": "on_track", "label": "+5 days, 4 Dec"},
+        {"name": "System test exit", "baseline": "2027-01-15", "forecast": "2027-01-28", "status": "at_risk", "label": "+8 days, 28 Jan"},
+        {"name": "User testing exit", "baseline": "2027-02-12", "forecast": "2027-02-26", "status": "at_risk", "label": "+10 days, 26 Feb"},
+        {"name": "Go-live", "baseline": "2027-03-01", "forecast": "2027-03-15", "status": "at_risk", "label": "+10 days, 15 Mar", "focus": true}
+      ],
+      "note": "System test exit moves to 28 January and every later milestone moves with it. Option B takes group bookings out of user testing, which shortens it by two weeks and returns go-live to 1 March.",
+      "source": "Source: project schedule v14, 15 Dec 2026. Slips are working days against the approved baseline."
+    },
+    {
+      "type": "budget",
+      "eyebrow": "Budget",
+      "title": "Forecast cost is $4.33m, 3.1% over budget and inside the 5% tolerance",
+      "title_focus": "3.1% over budget",
+      "kpis": [
+        {"label": "Approved budget", "value": "$4.20m", "note": "Excludes $0.30m contingency held by the committee."},
+        {"label": "Actual to 30 Nov", "value": "$2.61m", "note": "62% spent with 62% of the timeline elapsed."},
+        {"label": "Forecast cost", "value": "$4.33m", "note": "Was $4.22m at the 19 November meeting."},
+        {"label": "Variance", "value": "+3.1%", "status": "on_track", "note": "On track, ↓ worsening", "focus": true}
+      ],
+      "bars": {"approved": 4.20, "actual": 2.61, "forecast_to_complete": 1.72, "format": "${:.2f}m"},
+      "note": "The $0.13m increase is extended vendor support during system testing. It is covered by decision 2, which would leave $0.17m of contingency.",
+      "source": "Source: finance actuals to 30 Nov 2026 plus vendor re-plan of 9 Dec 2026."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Risks and issues",
+      "title": "Two High items sit behind the schedule slip, and both have a fix due by 12 January",
+      "title_focus": "Two High items",
+      "table": {
+        "columns": ["ID", "Risk or issue", "Rating", "Movement", "Owner", "Next action and due date"],
+        "widths": [110, 610, 150, 170, 240, 400],
+        "highlights": [[0, 2], [1, 2]],
+        "rows": [
+          ["I-03", "Issue: import fails on bookings with duplicate references, 3.2% of all bookings.", "High", "New", "Solution Architect", "Data cleanse script into system test, 12 Jan"],
+          ["R-07", "Vendor import tool defects recur in system test cycle 3.", "High", "↑ Rising", "Vendor Manager", "Retest vendor patch 2.4.1, 8 Jan"],
+          ["R-11", "Option B leaves user testing with no time to retest a failed scenario.", "Medium", "New", "Test Lead", "Agree entry criteria and triage rules, 22 Jan"],
+          ["R-04", "Contact centre training overlaps with go-live week.", "Medium", "→ Stable", "Change Manager", "Confirm training roster, 15 Feb"],
+          ["R-09", "Penetration test on 8 February finds a critical defect late.", "Medium", "→ Stable", "Security Lead", "Early scan of payment flows, 20 Jan"]
+        ]
+      },
+      "note": "Top 5 of 23 open risks and 4 open issues. The full register is in the appendix pack.",
+      "note_style": "plain",
+      "source": "Source: risk and issue register, 15 Dec 2026."
+    },
+    {
+      "type": "two_tables",
+      "eyebrow": "Dependencies and change",
+      "title": "One external dependency is at risk: the firewall change needs approval on 13 January",
+      "title_focus": "the firewall change",
+      "left_width": 960,
+      "left": {
+        "label": "Dependencies outside the project",
+        "columns": ["Dependency", "Owner", "Needed by", "Status"],
+        "widths": [330, 230, 150, 250],
+        "highlights": [[0, 3]],
+        "rows": [
+          ["Firewall change for the booking service", "Infrastructure Manager", "15 Jan", "At risk: change board sits 13 Jan"],
+          ["Customer system release 26.1", "CRM Product Owner", "22 Jan", "On track"],
+          ["Contact centre training rosters", "Operations Manager", "15 Feb", "Not started"]
+        ]
+      },
+      "right": {
+        "label": "Change requests",
+        "columns": ["ID", "Change", "Status"],
+        "widths": [120, 330, 230],
+        "bold_cells": [[0, 2]],
+        "rows": [
+          ["CR-014", "Defer group bookings to Release 1.1", "Pending: decision 1"],
+          ["CR-012", "Change of SMS reminder provider, no cost", "Approved 19 Nov"]
+        ]
+      },
+      "note": "If the firewall change is not approved on 13 January, system test cycle 3 cannot finish on 28 January. The Infrastructure Manager has the submission ready.",
+      "source": "Source: dependency log and change register, 15 Dec 2026."
+    },
+    {
+      "type": "two_tables",
+      "eyebrow": "Next period and actions",
+      "title": "By the 21 January meeting, system test cycle 3 will show whether the vendor fix holds",
+      "title_focus": "whether the vendor fix holds",
+      "left_width": 680,
+      "left": {
+        "label": "Planned before 21 January",
+        "columns": ["Outcome", "Due"],
+        "widths": [480, 200],
+        "highlights": [[0, 0], [0, 1]],
+        "rows": [
+          ["Vendor patch 2.4.1 retested", "8 Jan"],
+          ["Data cleanse script in system test", "12 Jan"],
+          ["Firewall change approved", "13 Jan"],
+          ["User testing entry criteria agreed", "20 Jan"]
+        ]
+      },
+      "right": {
+        "label": "Actions from the 19 November meeting",
+        "columns": ["ID", "Action", "Owner", "Status"],
+        "widths": [100, 420, 220, 220],
+        "bold_cells": [[2, 3]],
+        "rows": [
+          ["A-21", "Appoint a Test Lead", "Project Manager", "Closed 10 Dec"],
+          ["A-22", "Hold vendor escalation meeting", "Sponsor", "Closed 3 Dec"],
+          ["A-23", "Confirm the contingency drawdown process", "Finance Partner", "Open, due 22 Dec"]
+        ]
+      },
+      "note": "The next pack is issued on 18 January as a pre-read. If either High item has not closed by then, the status moves to Off track and the committee will be told before the meeting.",
+      "source": "Source: status record, week ending 15 Dec 2026, and the steering committee action log."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Appendix · How status is set",
+      "title": "Status is set against these tolerances; shaded cells show today’s position",
+      "title_focus": "shaded cells show today’s position",
+      "table": {
+        "columns": ["Dimension", "On track", "At risk", "Off track"],
+        "widths": [200, 480, 500, 500],
+        "bold_first_col": true,
+        "highlights": [[0, 2], [1, 1], [2, 1], [3, 2], [4, 2]],
+        "rows": [
+          ["Schedule", "Key milestones forecast within 5 working days of baseline", "A key milestone forecast 6 to 10 working days late", "More than 10 working days late"],
+          ["Scope", "All committed features in the current plan", "A committed feature will miss go-live without an approved change", "More than 10% of features will miss go-live"],
+          ["Budget", "Forecast cost within 5% of approved budget", "Forecast cost 5% to 10% over", "More than 10% over"],
+          ["Resources", "All key roles filled", "A key role vacant for up to 4 weeks, with cover", "Vacant for more than 4 weeks, or no cover"],
+          ["Risk", "No High risks or issues open", "High items open, each with a funded response", "A High item with no agreed response"]
+        ]
+      },
+      "note": "Overall status equals the worst dimension. An override needs a written reason, shown on the summary page. Delivery confidence is a separate forward view on a five-point scale from Green to Red.",
+      "source": "Source: project tolerances agreed with the Steering Committee. Example values for this illustration."
+    }
+  ]
+}
