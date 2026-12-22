@@ -1,6 +1,6 @@
 # PM skills for Claude and ChatGPT
 
-36 skills for running IT projects, installed together as one plugin or one at a time. Each folder under `skills/` is one skill, and the same files work in both apps.
+36 skills for running IT projects, installed together as one plugin or one at a time. Each folder under `skills/` is one skill, and both apps use the same files.
 
 By Gorjan Ivanovski, Senior IT Project and Program Manager, Brisbane.
 
@@ -74,16 +74,8 @@ OpenAI lists skills as available on Business, Enterprise, Healthcare and Edu pla
 - It will not send emails, submit forms, approve invoices or change tickets until you have seen the exact content and agreed.
 - Contract and statement of work reviews are from a delivery point of view and are not legal advice.
 
-## State of testing, 22 December 2026
-
-- **ChatGPT:** the files follow the format OpenAI publishes. They have not yet been installed or run in ChatGPT, and the skills that build Word, Excel and PowerPoint files depend on what ChatGPT can run in your workspace.
-- `pm-steerco-pack`: the deck builder has been run and rendered in the default look and inside a stand-in company template. Not yet run with a real corporate template or opened in PowerPoint itself.
-- `pm-status-capture` and the other 34 skills: written and format-checked, not yet run on a real project. Expect to adjust them after first use.
-
-## Honest limits
-
-These are one practitioner's skills. They are free, they come with no warranty, and you remain responsible for what you send. They are aligned with PRINCE2, the PMBOK Guide and Scrum and are not endorsed by any of them, or by Anthropic or OpenAI.
-
 ## Licence
 
 [MIT](LICENSE). You can use, change and share these skills, including at work, as long as you keep the copyright notice.
+
+They are aligned with PRINCE2, the PMBOK Guide and Scrum. They are my own work and are not endorsed by those bodies, or by Anthropic or OpenAI.
