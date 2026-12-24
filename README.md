@@ -10,13 +10,13 @@ Turn on "Code execution and file creation" in Claude under Settings > Capabiliti
 
 - **Claude app, from this repository:** Customize > Plugins > Add > Add marketplace > Add from a repository, then enter `Gorjan-Ivanovski/pm-skills` and install `pm-skills`.
 - **Claude Code:** run `claude plugin marketplace add Gorjan-Ivanovski/pm-skills`, then `claude plugin install pm-skills@pm-skills`.
-- **One skill at a time:** download it from the [AI skills page](https://gorjan-personal-website-production.up.railway.app/tools/skills), or zip a folder from `skills/`, and upload it.
+- **One skill at a time:** download it from the [AI skills page](https://gorjan.me/tools/skills), or zip a folder from `skills/`, and upload it.
 
 ## Install in ChatGPT
 
 OpenAI lists skills as available on Business, Enterprise, Healthcare and Edu plans. A workspace administrator may control uploads.
 
-- **One skill at a time:** download it from the [AI skills page](https://gorjan-personal-website-production.up.railway.app/tools/skills), then in ChatGPT choose Plugins > Skills > Add > Upload from your computer. ChatGPT scans a skill before you can use it. Type `@` in a chat to pick it.
+- **One skill at a time:** download it from the [AI skills page](https://gorjan.me/tools/skills), then in ChatGPT choose Plugins > Skills > Add > Upload from your computer. ChatGPT scans a skill before you can use it. Type `@` in a chat to pick it.
 - **All 36 together:** download the ChatGPT plugin from the same page, then choose Plugins > Add ZIP file. Some workspaces only let an administrator do this.
 - **Codex CLI:** run `codex plugin marketplace add Gorjan-Ivanovski/pm-skills`.
 
